@@ -10,16 +10,16 @@ Exploring earth, one commit at a time.
 
 **Languages:**  
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) 
-![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white) 
 ![R](https://img.shields.io/badge/-R-276DC3?logo=r&logoColor=white) 
+![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white) 
 
 **Frameworks & Libraries:**  
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white) 
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/-SciPy-8CAAF0?logo=scipy&logoColor=white) 
-![Scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikit-learn&logoColor=white) 
 ![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?logo=matplotlib&logoColor=white) 
 ![Seaborn](https://img.shields.io/badge/-Seaborn-2E2E2E?logo=seaborn&logoColor=white) 
+![Scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikit-learn&logoColor=white) 
 
 **Tools & Others:**  
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) 
