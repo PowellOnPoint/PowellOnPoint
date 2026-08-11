@@ -33,18 +33,6 @@ Exploring earth, one commit at a time.
 ![Microsoft Office](https://img.shields.io/badge/-Microsoft%20Office-D83B01?logo=microsoft-office&logoColor=white) 
 ![Adobe Creative Suite](https://img.shields.io/badge/-Adobe%20Creative%20Suite-000000?logo=adobe&logoColor=white)
 
-
-### 📌 Pinned / Featured Projects
-
-- **[AccountPy](https://github.com/powellonpoint/AccountPy)**  
-  Python automated accounting reports – leverages Python for streamlining financial reporting and data automation.
-
-- **[Notes](https://github.com/powellonpoint/Notes)**  
-  Personal knowledge base and notes repository, built with Jupyter Notebooks for data science explorations and insights.
-
-- **[Weekenders](https://github.com/powellonpoint/Weekenders)**  
-  Weekend projects in Python – fun scripts and tools for automation, analysis, and experimentation.
-
 ### 📊 GitHub Stats
 
 ![Aaron's GitHub stats](https://github-readme-stats.vercel.app/api?username=powellonpoint&show_icons=true&theme=radical&hide_border=true)
